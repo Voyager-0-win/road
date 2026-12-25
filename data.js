@@ -2,8 +2,8 @@ export const skills = [
   { title: "Algorithms", percent: 42 },
   { title: "Python", percent: 34 },
   { title: "Vue", percent: 31 },
+  { title: "C/C++", percent: 30 },
   { title: "Js/Ts", percent: 25 },
-  { title: "C/C++", percent: 24 },
   { title: "Astro", percent: 6 },
   { title: "Node.js", percent: 3 }
 ]
